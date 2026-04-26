@@ -1,0 +1,11 @@
+C:\Users\guioj\OneDrive\Desktop\practica 4 Gio\Guia7Giova\Guia7Giova\bin\Debug\Guia7Giova.exe.config
+C:\Users\guioj\OneDrive\Desktop\practica 4 Gio\Guia7Giova\Guia7Giova\bin\Debug\Guia7Giova.exe
+C:\Users\guioj\OneDrive\Desktop\practica 4 Gio\Guia7Giova\Guia7Giova\bin\Debug\Guia7Giova.pdb
+C:\Users\guioj\OneDrive\Desktop\practica 4 Gio\Guia7Giova\Guia7Giova\obj\Debug\Guia7Giova.csproj.AssemblyReference.cache
+C:\Users\guioj\OneDrive\Desktop\practica 4 Gio\Guia7Giova\Guia7Giova\obj\Debug\Guia7Giova.Form1.resources
+C:\Users\guioj\OneDrive\Desktop\practica 4 Gio\Guia7Giova\Guia7Giova\obj\Debug\Guia7Giova.Form2.resources
+C:\Users\guioj\OneDrive\Desktop\practica 4 Gio\Guia7Giova\Guia7Giova\obj\Debug\Guia7Giova.Properties.Resources.resources
+C:\Users\guioj\OneDrive\Desktop\practica 4 Gio\Guia7Giova\Guia7Giova\obj\Debug\Guia7Giova.csproj.GenerateResource.cache
+C:\Users\guioj\OneDrive\Desktop\practica 4 Gio\Guia7Giova\Guia7Giova\obj\Debug\Guia7Giova.csproj.CoreCompileInputs.cache
+C:\Users\guioj\OneDrive\Desktop\practica 4 Gio\Guia7Giova\Guia7Giova\obj\Debug\Guia7Giova.exe
+C:\Users\guioj\OneDrive\Desktop\practica 4 Gio\Guia7Giova\Guia7Giova\obj\Debug\Guia7Giova.pdb
